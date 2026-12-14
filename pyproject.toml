@@ -7,7 +7,9 @@ requires-python = ">=3.13"
 dependencies = [
     "imbalanced-learn>=0.14.2",
     "joblib>=1.6.0",
+    "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+    "xgboost>=3.4.1",
 ]
